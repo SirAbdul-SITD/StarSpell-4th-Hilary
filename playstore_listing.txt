@@ -1,0 +1,52 @@
+# STARSPELL — GOOGLE PLAY STORE LISTING
+# Bundle: com.hilaryapps.starspell
+
+APP TITLE
+━━━━━━━━━━━━━━━━━━━━━━━
+StarSpell: Word Scramble Puzzle Game
+
+SHORT DESCRIPTION (80 chars)
+━━━━━━━━━━━━━━━━━━━━━━━
+Spell words across the galaxy! Cosmic word scramble with 3,000+ stellar challenges.
+
+LONG DESCRIPTION
+━━━━━━━━━━━━━━━━━━━━━━━
+⭐ StarSpell — Spell Across the Stars.
+
+The cosmos is made of words — you just have to unscramble them. StarSpell takes word puzzles into the galaxy with a stunning deep-space theme and stellar gameplay.
+
+🎮 THREE COSMIC MODES
+🧩 Classic Orbit — Drift through 100 words per category session across 21 star systems
+⛓ Chain Nova — words connect like constellations · break the chain and fade to black
+⚡ Blitz Comet — 60 seconds of shooting-star word action
+
+✅ FEATURES
+• 3,000+ words · 21 categories
+• Deep space gold & purple theme
+• Supernova tiles — explosive 2x score
+• Streak combos with cosmic multipliers
+• Hint & Shuffle power-ups
+• 100% offline · No ads · Free
+
+Download StarSpell. Your constellation awaits. ⭐
+
+CATEGORY: Games > Word
+RATING: Everyone (E) · IARC 3+
+PRICING: Free · No IAPs · No Ads
+
+CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━
+Email: support@starspell.app
+Privacy: https://starspell.app/privacy
+
+WHAT'S NEW v1.0
+━━━━━━━━━━━━━━━━━━━━━━━
+🎉 Welcome to StarSpell v1.0!
+• Classic, Chain & Blitz modes
+• 3,000+ words · 21 categories
+• Blast tiles · combos · coins
+• 100% offline · no ads · free
+
+DATA SAFETY: No data collected · Local only · Families: YES
+
+BUNDLE: com.hilaryapps.starspell · v1.0.0+1 · minSDK 21
